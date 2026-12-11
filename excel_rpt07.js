@@ -42,7 +42,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Adiabatic process (final T and P for different gases)",
    "diff": "E",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 2,
@@ -51,7 +51,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Calculation of work in different Thermodynamics Process",
    "diff": "E",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 3,
@@ -60,7 +60,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Pressure of an ideal gas (kinetic theory expression)",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 4,
@@ -69,7 +69,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Calculation of work in different Thermodynamics Process",
    "diff": "E",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 5,
@@ -78,7 +78,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Calculation of work in different Thermodynamics Process",
    "diff": "M",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 6,
@@ -87,7 +87,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Flux and Application of Faraday\u2019s Laws & Lenz's law (Single loop)",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 7,
@@ -96,7 +96,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Calculation of work in different Thermodynamics Process",
    "diff": "M",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 8,
@@ -105,7 +105,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Calculation of work in different Thermodynamics Process",
    "diff": "H",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 9,
@@ -114,7 +114,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Induced EMF in Rotating / CTRM Conductor & Loop",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 10,
@@ -123,7 +123,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Induced EMF in Rotating / CTRM Conductor & Loop",
    "diff": "M",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 11,
@@ -132,7 +132,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Flux and Application of Faraday\u2019s Laws & Lenz's law (Single loop)",
    "diff": "E",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 12,
@@ -141,7 +141,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Flux and Application of Faraday\u2019s Laws & Lenz's law (Single loop)",
    "diff": "E",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 13,
@@ -150,7 +150,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Self Induction & Mutual Induction and Magnetic Energy Density",
    "diff": "E",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 14,
@@ -159,7 +159,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "First law Thermodynamics & Specific heat in Different process",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 15,
@@ -168,7 +168,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Self Induction & Mutual Induction and Magnetic Energy Density",
    "diff": "E",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 16,
@@ -177,7 +177,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Fluid Statics Buoyancy",
    "diff": "E",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 17,
@@ -186,7 +186,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Fluid Statics Buoyancy",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 18,
@@ -195,7 +195,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Fluid Statics Pressure & Pressure Force",
    "diff": "M",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 19,
@@ -204,7 +204,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Ideal gas equation (dissociation, change in moles)",
    "diff": "M",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 20,
@@ -213,7 +213,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Degree of freedom, Law of Equipartition and Internal energy of Gas",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 21,
@@ -267,7 +267,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Separation Technique",
    "diff": "E",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 27,
@@ -276,7 +276,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Separation Technique",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 28,
@@ -285,7 +285,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Separation Technique",
    "diff": "E",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 29,
@@ -294,7 +294,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Elements detection and Chromatography",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 30,
@@ -303,7 +303,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Quantitative estimation of elements (Dumas, Kjeldahl)",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 31,
@@ -312,7 +312,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Quantitative estimation of elements (Dumas, Kjeldahl)",
    "diff": "E",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 32,
@@ -321,7 +321,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Quantitative estimation of elements (Carius, Kjeldahl)",
    "diff": "E",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 33,
@@ -330,7 +330,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Physical properties of haloarenes (density)",
    "diff": "M",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 34,
@@ -339,7 +339,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Stability Of Resonating Structures And Different Species",
    "diff": "E",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 35,
@@ -348,7 +348,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Carbocations",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 36,
@@ -357,7 +357,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Acidic Strength",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 37,
@@ -366,7 +366,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Acidic Strength",
    "diff": "E",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 38,
@@ -375,7 +375,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Feasible Reactions Of Acids And Bases",
    "diff": "E",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 39,
@@ -384,7 +384,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Basic Strength",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 40,
@@ -393,7 +393,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Concept Of Aromaticity",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 41,
@@ -402,7 +402,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Separation Technique",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 42,
@@ -411,7 +411,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Concept Of Aromaticity",
    "diff": "M",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 43,
@@ -420,7 +420,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Element Of Symmetries (POS, COS, AOS)",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 44,
@@ -429,7 +429,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Calculation Of No. Of Stereoisomers",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 45,
@@ -438,7 +438,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Calculation Of No. Of Stereoisomers",
    "diff": "E",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 46,
@@ -492,7 +492,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Orthocentre of Triangle",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 52,
@@ -501,7 +501,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Inclination and slope of line",
    "diff": "H",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 53,
@@ -510,7 +510,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Area of Triangle",
    "diff": "M",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 54,
@@ -519,7 +519,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Orthocentre of Triangle",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 55,
@@ -528,7 +528,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Position of Point w.r.t. a line",
    "diff": "M",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 56,
@@ -537,7 +537,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Parallelogram problems (vertices)",
    "diff": "M",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 57,
@@ -546,7 +546,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Mirror Image",
    "diff": "M",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 58,
@@ -555,7 +555,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Position of Point w.r.t. a line",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 59,
@@ -564,7 +564,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Locus",
    "diff": "H",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 60,
@@ -573,7 +573,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Distance between two parallel lines",
    "diff": "M",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 61,
@@ -582,7 +582,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Concurrent lines (consistency of three equations)",
    "diff": "M",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 62,
@@ -591,7 +591,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Isosceles triangle (equation of sides)",
    "diff": "M",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 63,
@@ -600,7 +600,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Circle circumscribing rectangle or square",
    "diff": "M",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 64,
@@ -609,7 +609,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Relative position of two circle",
    "diff": "E",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 65,
@@ -618,7 +618,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Locus of mid-points of chords",
    "diff": "M",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 66,
@@ -627,7 +627,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "General Equation of Circle",
    "diff": "M",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 67,
@@ -636,7 +636,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Different general Properties of circle",
    "diff": "H",
    "type": "mcq",
-   "key": "4"
+   "key": 4
   },
   {
    "n": 68,
@@ -645,7 +645,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Common tangent from Circle to circle",
    "diff": "M",
    "type": "mcq",
-   "key": "3"
+   "key": 3
   },
   {
    "n": 69,
@@ -654,7 +654,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Concentric circles (area of annuli)",
    "diff": "E",
    "type": "mcq",
-   "key": "1"
+   "key": 1
   },
   {
    "n": 70,
@@ -663,7 +663,7 @@ window.officialBank['excel_rpt07'] = {
    "topic": "Length of Tangent",
    "diff": "M",
    "type": "mcq",
-   "key": "2"
+   "key": 2
   },
   {
    "n": 71,
